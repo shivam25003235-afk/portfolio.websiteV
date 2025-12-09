@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Portfolio | About Me</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+ <style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #ead6d6;
+}
+
+/* ===============================
+   NAVIGATION BAR (COMMON)
+================================= */
+nav {
+    background: #333;
+    color: white;
+    padding: 15px 0;
+}
+
+nav .container {
+    width: 90%;
+    margin: auto;
+
+    /* Flexbox used here */
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+nav h2 {
+    margin: 0;
+}
+
+nav ul {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+
+    display: flex;
+}
+
+nav ul li {
+    margin-left: 20px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+}
+
+nav ul li a:hover {
+    color: #ffcc00;
+}
+
+
+.banner {
+    background: #555;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.about-container {
+    width: 80%;
+    padding: 20px;
+    margin: auto;
+    overflow: auto;
+}
+
+.about-container img {
+    float: left;
+    width: 250px;
+    margin-right: 20px;
+    border-radius: 10px;
+}
+.skills-section {
+    width: 85%;
+    margin: auto;
+
+    
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+.skill-card {
+    width: 32%;
+    padding: 20px;
+    background: #fff;
+    border: 3px solid #ccc;
+    border-radius: 10px;
+}
+
+
+.contact-form {
+    width: 40%;
+    margin: auto;
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0px 0px 12px #ccc;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 10px;
+    margin: 10px 0;
+}
+
+button {
+    background: #333;
+    color: white;
+    padding: 12px 25px;
+    border: none;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ffcc00;
+    color: #000;    
+}
+footer {
+    margin-top: 30px;
+    padding: 20px;
+    background: #333;
+    text-align: center;
+    color: white;
+}
+    </style>
+
+<body>
+
+<!-- NAVIGATION BAR -->
+<nav>
+    <div class="container">
+        <h2>Student Portfolio</h2>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="skills.html">Skills</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </div>
+</nav>
+
+<!-- ABOUT SECTION (FLOAT USED HERE) -->
+<div class="about-container">
+    <img src="" alt="Profile Picture">
+
+    <h2>About Me</h2>
+    <p>
+        Hello! I am Shivam maurya a hardworking student passionate about technology and learning.
+        I enjoy creating websites, solving programming problems, and working on creative projects.
+        Every day I try to improve myself by learning new skills and exploring new ideas.
+        My goal is to become a successful software developer and create useful tools for people.
+    </p> 
+    <h2>skills</h2>
+    <ul>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>Python</li>
+        <li>Problem Solving</li>
+        <li>Team Collaboration</li>
+        <li>Creative Thinking</li>
+    </ul>
+    <h2>contact</h2>
+    <li>    Name:Shivam maurya </li>
+    <li>Roll No.:202501100300235</li>
+    <li>branch : CSE(AI) sec-D</li>
+
+ 
+
+</div>
+
+
+<footer>
+    © 2025 Student Portfolio | All Rights Reserved
+</footer>
+
+</body>
+</html>
